@@ -1,4 +1,4 @@
-# NEW DESKTOP OS (future name: NOVA OS)
+#  NOVA OS
 
 A from-scratch 64-bit (x86-64) desktop operating system written in C and
 assembly. It has its own kernel, memory manager, PS/2 keyboard and mouse
